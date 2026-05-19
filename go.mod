@@ -9,8 +9,8 @@ require (
 	github.com/livekit/protocol v1.45.6
 	github.com/twitchtv/twirp v8.1.3+incompatible
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af
-	k8s.io/apimachinery v0.36.0
-	sigs.k8s.io/controller-runtime v0.24.0
+	k8s.io/apimachinery v0.36.1
+	sigs.k8s.io/controller-runtime v0.24.1
 )
 
 require (
